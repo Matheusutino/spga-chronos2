@@ -1,0 +1,16 @@
+Setting,Metric,Method,Mean,Median,|cov-0.8|
+TFB,SQL,Chronos-2 UV,1.0162,1.0058,
+TFB,SQL,Chronos-2 MV,1.0000,1.0000,
+TFB,SQL,Uniform GA,0.9951,0.9972,
+TFB,SQL,SPGA-L (β=0.1),0.9937,0.9963,
+TFB,SQL,SPGA-U (γ=0.1),0.9934,0.9972,
+TFB,coverage80,Chronos-2 UV,0.7470,0.7478,0.0530
+TFB,coverage80,Chronos-2 MV,0.7764,0.7711,0.0362
+TFB,coverage80,Uniform GA,0.7821,0.7834,0.0349
+TFB,coverage80,SPGA-L (β=0.1),0.7845,0.7900,0.0311
+TFB,coverage80,SPGA-U (γ=0.1),0.7846,0.7880,0.0313
+TFB,width80,Chronos-2 UV,0.9673,0.9750,
+TFB,width80,Chronos-2 MV,1.0000,1.0000,
+TFB,width80,Uniform GA,1.0059,1.0030,
+TFB,width80,SPGA-L (β=0.1),1.0051,1.0005,
+TFB,width80,SPGA-U (γ=0.1),1.0048,1.0012,

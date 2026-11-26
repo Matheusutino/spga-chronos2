@@ -1,0 +1,29 @@
+[project]
+name = "spga"
+version = "0.1.0"
+description = "Inference-time modulation of the group attention of Chronos-2 (frozen model, no training)"
+readme = "README.md"
+requires-python = ">=3.11"
+dependencies = [
+    "chronos-forecasting>=2.3",
+    "torch>=2.4",
+    "numpy",
+    "pandas",
+    "scipy",
+    "matplotlib",
+    "pyyaml",
+    "tabulate",
+]
+
+[project.optional-dependencies]
+dev = ["pytest"]
+
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[tool.setuptools]
+packages = ["spga"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]

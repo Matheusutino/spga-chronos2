@@ -1,0 +1,37 @@
+\begin{table*}[htbp]
+  \centering
+  \scriptsize
+  \caption{The 25 multivariate TFB datasets. Official chronological splits, up to 25 evenly spread origins in the validation and in the test split, TFB's context $L$ (baselines) and horizon $H$; Chronos-2 sees the whole history before each origin, up to 8192 points. $^\dagger$Trading days; the TFB files carry no timestamps.}
+  \label{tab:datasets}
+  \begin{tabular}{lrrrrrr}
+    \toprule
+    Dataset & Freq. & $C$ & $L$ & $H$ & Val rows & Test rows \\
+    \midrule
+    ETTh1 & 1 h & 7 & 320 & 96 & 25 & 25 \\
+    ETTh2 & 1 h & 7 & 320 & 96 & 25 & 25 \\
+    Exchange & 1 day & 8 & 320 & 96 & 25 & 25 \\
+    Weather & 10 min & 21 & 320 & 96 & 25 & 25 \\
+    ILI & 1 week & 7 & 104 & 24 & 25 & 25 \\
+    ETTm1 & 15 min & 7 & 320 & 96 & 25 & 25 \\
+    ETTm2 & 15 min & 7 & 320 & 96 & 25 & 25 \\
+    Electricity & 1 h & 321 & 320 & 96 & 25 & 25 \\
+    Traffic & 1 h & 862 & 320 & 96 & 25 & 25 \\
+    Solar & 10 min & 137 & 320 & 96 & 25 & 25 \\
+    Wind & 15 min & 7 & 320 & 96 & 25 & 25 \\
+    AQShunyi & 1 h & 11 & 320 & 96 & 25 & 25 \\
+    AQWan & 1 h & 11 & 320 & 96 & 25 & 25 \\
+    CzeLan & 30 min & 11 & 320 & 96 & 25 & 25 \\
+    ZafNoo & 30 min & 11 & 320 & 96 & 25 & 25 \\
+    PEMS04 & 5 min & 307 & 320 & 96 & 25 & 25 \\
+    PEMS08 & 5 min & 170 & 320 & 96 & 25 & 25 \\
+    PEMS-BAY & 5 min & 325 & 320 & 96 & 25 & 25 \\
+    METR-LA & 5 min & 207 & 320 & 96 & 25 & 25 \\
+    Covid-19 & 1 day & 948 & 104 & 24 & 25 & 25 \\
+    FRED-MD & 1 month & 107 & 104 & 24 & 25 & 25 \\
+    NASDAQ & 1 day$^\dagger$ & 5 & 104 & 24 & 25 & 25 \\
+    NN5 & 1 day & 111 & 104 & 24 & 25 & 25 \\
+    NYSE & 1 day$^\dagger$ & 5 & 104 & 24 & 25 & 25 \\
+    Wike2000 & 1 day & 2000 & 104 & 24 & 25 & 25 \\
+    \bottomrule
+  \end{tabular}
+\end{table*}

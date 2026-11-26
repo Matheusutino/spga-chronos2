@@ -1,0 +1,27 @@
+{
+ "criterion": "argmin_theta of the arithmetic mean over the datasets ({'TFB': 25}) of val MAE / val MAE of Chronos-2 MV; MAE normalised by the training-part std; up to 25 validation origins per item; Chronos-2 context up to 8192; ties -> closest to 0.5",
+ "selected_at": "2026-11-26T14:27:34Z",
+ "selected": {
+  "M3": {
+   "name": "Mix GA",
+   "param": "alpha",
+   "value": 1.0,
+   "mean_rel_val_MAE": 0.9973271190614511,
+   "median_rel_val_MAE": 0.9985250046761763
+  },
+  "M4": {
+   "name": "SPGA-L",
+   "param": "beta",
+   "value": 0.1,
+   "mean_rel_val_MAE": 0.9945169234863669,
+   "median_rel_val_MAE": 0.9956765354020428
+  },
+  "M5": {
+   "name": "SPGA-U",
+   "param": "gamma",
+   "value": 0.1,
+   "mean_rel_val_MAE": 0.9945875711831899,
+   "median_rel_val_MAE": 0.9957577841836988
+  }
+ }
+}

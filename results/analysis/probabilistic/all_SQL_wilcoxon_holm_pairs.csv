@@ -1,0 +1,11 @@
+method_a,method_b,rank_a,rank_b,median_err_diff,a_better_on,W,p_raw,identical,p_holm,significant
+SPGA-L (β=0.1),SPGA-U (γ=0.1),2.4,2.52,-5.3959e-05,14,146,0.672075,False,0.800865,False
+SPGA-L (β=0.1),Uniform GA,2.4,2.84,-0.00232407,15,114,0.200216,False,0.800865,False
+SPGA-L (β=0.1),Chronos-2 MV,2.4,3.28,-0.00369808,16,99,0.0903161,False,0.632213,False
+SPGA-L (β=0.1),Chronos-2 UV,2.4,3.96,-0.0142065,20,42,0.000631332,False,0.00631332,True
+SPGA-U (γ=0.1),Uniform GA,2.52,2.84,-0.0020338,15,118,0.241066,False,0.800865,False
+SPGA-U (γ=0.1),Chronos-2 MV,2.52,3.28,-0.00280727,16,101,0.101397,False,0.632213,False
+SPGA-U (γ=0.1),Chronos-2 UV,2.52,3.96,-0.0127034,20,43,0.000714958,False,0.00643462,True
+Uniform GA,Chronos-2 MV,2.84,3.28,-0.00281223,15,118,0.241066,False,0.800865,False
+Uniform GA,Chronos-2 UV,2.84,3.96,-0.013166,19,70,0.0114533,False,0.0916266,False
+Chronos-2 MV,Chronos-2 UV,3.28,3.96,-0.0058488,15,102,0.107315,False,0.632213,False
